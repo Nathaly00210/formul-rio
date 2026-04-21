@@ -1,0 +1,159 @@
+body {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    background: linear-gradient(135deg, #1e1e2f, #3a3a6a);
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    display: flex;
+    align-items: flex-start;
+    padding: 40px 0;
+    justify-content: center;
+    color: #333;
+}
+
+h1{
+    font-size: 28px;
+    color: #000;
+    position: relative;
+    text-align: center;
+    color: white;
+}
+
+h1::after {
+    content: "";
+    width: 40px;
+    height: 3px;
+    background: #6c63ff;
+    position: absolute;
+    bottom: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+p {
+    color: #777;
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+form p,
+form label {
+    color:#333;
+}
+
+fieldset {
+    border: none;
+    padding: 2rem 0;
+    border-bottom: 3px solid #3b3b4f;
+}
+
+label {
+    display: block;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+input, textarea {
+    background-color: #0a0a23;
+    border: 1px solid black;
+    color: #ffffff;
+}
+
+.inline {
+    width: unset;
+    margin: 0 0.5rem 0 0;
+    vertical-align: middle;
+}
+
+input[type="submit"] {
+    margin-top: 20px;
+    background: linear-gradient(135deg, #6c63ff, #8a84ff);
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 10px;
+    padding: 12px;
+    transition: 0.3s;
+}
+
+input[type="submit"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Container */
+.container {
+    width: 100%;
+    max-width: 400px;
+}
+
+/* Efeito quando clica */
+input:focus, select:focus {
+    border-color: #6c63ff;
+    box-shadow: 0 0 8px rgba(108, 99, 255, 0.4);
+}
+
+/* Radio */
+.radio-group {
+    margin-top: 10px;
+}
+
+.radio-group label {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+.checkbox-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.checkbox-group label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+hr {
+    border: none;
+    height: 1px;
+    background: #ddd;
+    margin: 20px 0;
+}
+
+input:hover, select:hover {
+    border-color: #6c63ff;
+}
+
+p, label {
+    color: #444;
+}
+
+.left-side {
+    color: #e0e0e0;
+}
+
+.checkbox-group input {
+    width: auto;
+    margin: 0;
+}
+
+* {
+    box-sizing: border-box;
+}

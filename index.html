@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html pt-br>
+    <head>
+        <link rel="stylesheet" href="styles.css">
+        <meta charset="UTF-8">
+        <title>Projeto de Formulário</title>
+    </head>
+    <body>
+        <div class="container">
+        <h1 id="title">Formulário de Pesquisa</h1>
+
+        <form id="survey-form">
+        <fieldset>
+            <label id="name-label">Nome</label>
+            <input id="name" type="text" placeholder="Digite o seu nome" required>
+
+            <label id="email-label">Email</label>
+            <input id="email" type="email" placeholder="Digite o seu email" required>
+
+            <label id="number-label">Idade</label>
+            <input id="number" type="number" placeholder="Digite a sua idade" min="18" max="60">
+
+            <label>Qual a sua escolaridade?</label>
+            <select id="dropdown-escolaridade">
+                <option>Ensino Médio</option>
+                <option>Técnico</option>
+                <option>Superior</option>
+            </select>
+        </fieldset>
+
+        <fieldset>
+            <p>Está trabalhando atualmente?</p>
+            <label><input type="radio" name="recommend-type" class="inline" value="1">Sim, trabalho e estudo</label>
+            <label><input type="radio" name="recommend-type" class="inline" value="2">Não trabalho, só estudo</label>
+            <label><input type="radio" name="recommend-type" class="inline" value="3">Sim, trabalho e não estudo</label>
+            <label><input type="radio" name="recommend-type" class="inline" value="4">Não trabalho e não estudo</label>
+        </fieldset>
+
+        <fieldset>
+            <label>Qual parte você mais gosta da Programação?</label>
+            <select id="dropdown-programacao">
+                <option value="">Selecione uma opção</option>
+                <option value="1">Desafios</option>
+                <option value="2">Projetos</option>
+                <option value="3">Comunidade de Desenvolvedores e Programadores</option>
+                <option value="4">Código aberto</option>
+            </select>
+        </fieldset>
+
+        <fieldset>
+            <p>Quais linguagens você domina?</p>
+                <div class="checkbox-group">
+                    <label><input type="checkbox" value="1">HTML</option></label>
+                    <label><input type="checkbox" value="2">CSS</option></label>
+                    <label><input type="checkbox" value="3">JavaScript</option></label>
+                    <label><input type="checkbox" value="4">Python</option></label>
+                    <label><input type="checkbox" value="5">C</option></label>
+                    <label><input type="checkbox" value="6">C++</option></label>
+                    <label><input type="checkbox" value="7">C#</option></label>
+                    <label><input type="checkbox" value="8">Git</option></label>
+                    <label><input type="checkbox" value="9">PHP</option></label>
+                    <label><input type="checkbox" value="10">Ruby</option></label>
+                    <label><input type="checkbox" value="11">Java</option></label>
+                    <label><input type="checkbox" value="13">TypeScript</option></label>
+                </div>
+        </fieldset>
+            <textarea>Insira o seu comentário aqui!</textarea>
+            <input type="submit" value="Enviar">
+        </form>
+        </div>
+    </body>
+</html>
